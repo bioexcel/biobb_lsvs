@@ -4,9 +4,9 @@
     "github": "https://github.com/bioexcel/biobb_lsvs",
     "readthedocs": "https://biobb-lsvs.readthedocs.io/en/latest/",
     "conda": "https://anaconda.org/bioconda/biobb_lsvs",
-    "docker": "https://quay.io/biocontainers/biobb_lsvs:5.2.0--pyhdfd78af_0",
-    "singularity": "https://depot.galaxyproject.org/singularity/biobb_lsvs:5.2.0--pyhdfd78af_0",
-    "version": "5.2.0",
+    "docker": "https://quay.io/biocontainers/biobb_lsvs:5.4.0--pyhdfd78af_0",
+    "singularity": "https://depot.galaxyproject.org/singularity/biobb_lsvs:5.4.0--pyhdfd78af_0",
+    "version": "5.4.0",
     "rest": true,
     "tools": [
         {
@@ -19,12 +19,12 @@
         }
     ],
     "dep_pypi": [
-        "install_requires=['biobb_common==5.2.0']",
+        "install_requires=['biobb_common==5.4.0']",
         "python_requires='>=3.11'"
     ],
     "dep_conda": [
         "python >=3.11",
-        "biobb_common ==5.2.0"
+        "biobb_common ==5.4.0"
     ],
     "keywords": [
         "virtual screening",
